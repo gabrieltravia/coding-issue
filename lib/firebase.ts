@@ -4,17 +4,17 @@ import { getFirestore } from "firebase/firestore";
 
 // Trovi questi dati nella Firebase Console -> Project Settings -> General -> "Your apps"
 const firebaseConfig = {
-  apiKey: "AIzaSyAN_sLNbTn-dM8VnmSVfobdr67pBIEMwQI",
+  apiKey: "volevi",
 
-  authDomain: "coding-issue-ranking.firebaseapp.com",
+  authDomain: "non",
 
-  projectId: "coding-issue-ranking",
+  projectId: "te",
 
-  storageBucket: "coding-issue-ranking.firebasestorage.app",
+  storageBucket: "li",
 
-  messagingSenderId: "190403438338",
+  messagingSenderId: "do",
 
-  appId: "1:190403438338:web:a28a223eac69d83ca5041b",
+  appId: "scusa",
 };
 
 // Inizializza Firebase
